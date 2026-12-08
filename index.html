@@ -3,441 +3,104 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sefika Efeoglu | Research Scientist</title>
+  <title>Şefika Efeoğlu | Researcher</title>
   <meta name="description" content="Research scientist working on knowledge graphs, large language models, continual learning, and trustworthy AI." />
   <style>
-    :root {
-      --primary: #4c1d95;
-      --secondary: #7c3aed;
-      --accent: #ddd6fe;
-      --bg: #fcfbff;
-      --text: #24163f;
-      --muted: #6f6290;
-      --card: #ffffff;
-      --border: #eadfff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html { scroll-behavior: smooth; }
-
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      color: var(--text);
-      background: var(--bg);
+      margin-left: clamp(16px, 4vw, 56px);
+      margin-right: clamp(16px, 4vw, 56px);
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1080px, 92%);
-      margin: 0 auto;
-    }
-
-    header {
-      background: var(--card);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    .navbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1rem 0;
-      gap: 1rem;
-    }
-
-    .logo {
-      font-weight: 800;
-      color: var(--primary);
-      font-size: 1.1rem;
-    }
-
-    nav ul {
-      list-style: none;
-      display: flex;
-      gap: 1rem;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      font-weight: 600;
-      color: var(--text);
-      padding: 0.4rem 0;
-      border-bottom: 2px solid transparent;
-    }
-
-    nav a:hover {
-      color: var(--secondary);
-      border-bottom-color: var(--secondary);
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #ffffff 0%, #f3e8ff 42%, var(--secondary) 100%);
-      color: #000000;
-      padding: 5rem 0;
-    }
-
-    .hero-grid {
+    .profile-header {
       display: grid;
-      grid-template-columns: 1fr 260px;
-      gap: 2rem;
-      align-items: center;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.3rem, 5vw, 3.8rem);
-      line-height: 1.1;
-      margin-bottom: 1rem;
-    }
-
-    .hero p {
-      font-size: 1.1rem;
-      color: #000000;
-      max-width: 720px;
-      margin-bottom: 1.5rem;
-    }
-
-    .profile-photo {
-      width: 220px;
-      height: 220px;
-      border-radius: 28px;
-      background: rgba(255,255,255,0.24);
-      border: 2px solid rgba(255,255,255,0.6);
-      margin-left: auto;
-      overflow: hidden;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+      grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
     }
 
     .profile-photo img {
-      width: 100%;
-      height: 100%;
       display: block;
-      object-fit: cover;
+      width: 100%;
+      height: auto;
     }
 
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      background: var(--accent);
-      color: var(--primary);
-      padding: 0.8rem 1.15rem;
-      border-radius: 999px;
-      font-weight: 700;
-    }
-
-    .btn.secondary {
-      background: rgba(255,255,255,0.12);
-      color: #000000;
-      border: 1px solid rgba(255,255,255,0.55);
-    }
-
-    .btn svg {
-      width: 1rem;
-      height: 1rem;
-      fill: currentColor;
-      flex-shrink: 0;
-    }
-
-    .social-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 1rem;
-    }
-
-    .social-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      color: #000000;
-      background: rgba(76, 29, 149, 0.28);
-      border: 1px solid rgba(255,255,255,0.28);
-      border-radius: 999px;
-      padding: 0.7rem 1rem;
-      font-weight: 700;
-      backdrop-filter: blur(10px);
-    }
-
-    .social-link svg {
-      width: 1rem;
-      height: 1rem;
-      fill: currentColor;
-      flex-shrink: 0;
-    }
-
-    section {
-      padding: 4rem 0;
-    }
-
-    .section-title {
-      margin-bottom: 1.8rem;
-    }
-
-    .section-title span {
-      display: inline-block;
-      color: var(--secondary);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      font-size: 0.8rem;
-      margin-bottom: 0.4rem;
-    }
-
-    .section-title h2 {
-      font-size: clamp(1.8rem, 3vw, 2.4rem);
-      color: var(--primary);
-    }
-
-    .section-title p {
-      color: var(--muted);
-      max-width: 760px;
-      margin-top: 0.5rem;
-    }
-
-    .grid {
+    .profile-contacts {
       display: grid;
-      gap: 1.25rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.25rem 1rem;
     }
 
-    .grid.two {
-      grid-template-columns: repeat(2, 1fr);
+    .profile-contacts p {
+      margin: 0;
     }
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 1.5rem;
-      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.04);
+    .profile-summary {
+      margin: 1.5rem 0 2rem;
     }
 
-    .card h3 {
-      color: var(--primary);
-      margin-bottom: 0.5rem;
+    .contact-box svg {
+      width: 1em;
+      height: 1em;
+      vertical-align: middle;
     }
 
-    .card p,
-    .card li {
-      color: var(--muted);
-    }
-
-    .tag {
-      display: inline-block;
-      background: #f3e8ff;
-      color: var(--secondary);
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      margin-bottom: 0.8rem;
-    }
-
-    .list {
-      list-style: none;
-      display: grid;
-      gap: 1rem;
-    }
-
-    .list-item {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.2rem;
-    }
-
-    .list-item h3 {
-      color: var(--primary);
-      margin-bottom: 0.25rem;
-    }
-
-    .meta {
-      color: var(--secondary);
-      font-weight: 700;
-      font-size: 0.9rem;
-      margin-bottom: 0.4rem;
-    }
-
-    .resume-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.25rem;
-    }
-
-    .resume-section h3 {
-      color: var(--primary);
-      margin-bottom: 0.8rem;
-    }
-
-    .resume-section ul {
-      padding-left: 1.2rem;
-      color: var(--muted);
-    }
-
-    .contact-box {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 2rem;
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 1.5rem;
-      align-items: center;
-      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.04);
-    }
-
-    .contact-box p {
-      color: var(--muted);
-      margin-top: 0.5rem;
-    }
-
-    footer {
-      background: #24163f;
-      color: #ddd6fe;
-      padding: 2rem 0;
-      text-align: center;
-    }
-
-    footer strong { color: white; }
-
-    @media (max-width: 800px) {
-      .hero-grid,
-      .grid.two,
-      .resume-grid,
-      .contact-box {
-        grid-template-columns: 1fr;
+    @media (max-width: 700px) {
+      .profile-header {
+        grid-template-columns: minmax(0, 1fr);
       }
 
-      .profile-photo {
-        margin: 1rem 0 0;
+      .profile-photo img {
+        max-width: 220px;
       }
 
-      .navbar {
-        align-items: flex-start;
-        flex-direction: column;
+      .profile-contacts {
+        grid-template-columns: minmax(0, 1fr);
       }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container navbar">
-      <a href="#home" class="logo">✦ Sefika Efeoglu</a>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="#about">👤 About</a></li>
-          <li><a href="#projects">🧪 Projects</a></li>
-          <li><a href="#resume">📄 Resume</a></li>
-          <li><a href="#publications">📚 Publications</a></li>
-          <li><a href="#news">✨ News</a></li>
-          <li><a href="#contact">✉️ Contact</a></li>
-        </ul>
-      </nav>
+  <header id="home">
+    <div class="profile-header">
+      <div class="profile-photo">
+        <img src="pic.jpg" alt="Şefika Efeoğlu" />
+      </div>
+      <div>
+        <h1>Şefika Efeoğlu</h1>
+        <div class="profile-contacts">
+          <p><a href="mailto:sefikaefeoglu@gmail.com">sefikaefeoglu@gmail.com</a><br />
+            <a href="https://github.com/sefeoglu">github.com/sefeoglu</a><br />
+            <a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&amp;hl=tr">Google Scholar</a><br />
+            <a href="https://huggingface.co/Sefika">Hugging Face</a></p>
+        </div>
+      </div>
     </div>
+    <p class="profile-summary">My research focuses on continual learning, representation learning, and neuro-symbolic AI, with an emphasis on the reliability and robustness of foundation models. I investigate how large language models (LLMs) acquire, retain, and update relational knowledge while preserving semantic and structural consistency. My research interests include catastrophic forgetting, selective unlearning, learning from sparse and incomplete data streams, and the development of representation-aware learning methods. I am also interested in graph representation learning, structured knowledge representation, and uncertainty-aware evaluation of continually learning systems.</p>
   </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <h1>Sefika Efeoglu</h1>
-          <p>
-            Research Scientist working on Semantic Web, Knowledge Graphs, Neuro-Symbolic AI, Large Language Models, Continual Learning, Retrieval-Augmented Generation, and Trustworthy AI.
-          </p>
-          <div class="button-row">
-            <a href="#projects" class="btn">View Projects</a>
-            <a href="#publications" class="btn secondary">View Publications</a>
-          </div>
-          <div class="social-row" aria-label="Social links">
-            <a href="https://github.com/sefeoglu" class="social-link">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.19-.02-2.15-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.69.08-.69 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.34.95.1-.75.4-1.25.72-1.54-2.56-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.47.11-3.07 0 0 .97-.31 3.19 1.18a10.96 10.96 0 0 1 5.8 0c2.22-1.49 3.18-1.18 3.18-1.18.63 1.6.24 2.78.12 3.07.74.8 1.18 1.82 1.18 3.08 0 4.43-2.69 5.4-5.26 5.68.42.36.78 1.08.78 2.18 0 1.57-.02 2.84-.02 3.23 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-              <span>GitHub</span>
-            </a>
-            <a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&hl=tr" class="social-link">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1.5 8 12 14 20.5 9.14V16H22V8L12 2Zm-6 9.73V16c0 2.76 3.13 5 6 5s6-2.24 6-5v-4.27L12 15l-6-3.27Z"/></svg>
-              <span>Google Scholar</span>
-            </a>
-            <a href="https://huggingface.co/Sefika" class="social-link">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5Zm10 0a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5ZM12 20c3.58 0 6.72-2.1 8.16-5.33a1 1 0 0 0-1.83-.8A6.94 6.94 0 0 1 12 18a6.94 6.94 0 0 1-6.33-4.13 1 1 0 0 0-1.83.8A8.96 8.96 0 0 0 12 20Zm-5.25-6.5a1 1 0 0 0 1.41 0l.34-.34.34.34a1 1 0 0 0 1.41-1.41l-1.05-1.05a1 1 0 0 0-1.41 0l-1.04 1.05a1 1 0 0 0 0 1.41Zm8.16 0a1 1 0 0 0 1.41 0l.34-.34.34.34a1 1 0 0 0 1.41-1.41l-1.05-1.05a1 1 0 0 0-1.41 0l-1.04 1.05a1 1 0 0 0 0 1.41ZM9 6.25a.75.75 0 0 0 .75-.75V4.75a.75.75 0 0 0-1.5 0v.75c0 .41.34.75.75.75Zm6 0a.75.75 0 0 0 .75-.75V4.75a.75.75 0 0 0-1.5 0v.75c0 .41.34.75.75.75Z"/></svg>
-              <span>Hugging Face</span>
-            </a>
-          </div>
-        </div>
-        <div class="profile-photo">
-          <img src="banner-head.jpg" alt="Sefika Efeoglu" />
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="container">
-        <div class="section-title">
-          <span>👤 About</span>
-          <h2>Profile</h2>
-          <p>
-            I am a Research Scientist at Senckenberg – Leibniz Institution for Biodiversity and Earth System Research and a PhD researcher in Computer Science at Free University of Berlin. My work focuses on scalable and explainable methods for knowledge graph construction, completion, reasoning, and information extraction by combining symbolic reasoning with foundation models. I am particularly interested in applying these methods to scientific knowledge management and biodiversity knowledge integration.
-          </p>
-        </div>
-      </div>
-    </section>
+  <main>
 
     <section id="projects">
       <div class="container">
         <div class="section-title">
-          <span>🧪 Projects</span>
           <h2>Research Projects</h2>
-          <p>Selected research and infrastructure projects from recent academic and applied work.</p>
+          <p>Berlin Open Science Platform (BUA), NFDI4DataScience, and BioFiD.</p>
         </div>
         <div class="grid two">
           <article class="card">
-            <span class="tag">Knowledge Graphs</span>
-            <h3>Continual Relation Extraction for Knowledge Graph Completeness</h3>
-            <p>PhD research on continual relation extraction using transformers, encoder-decoder models, and large language models to improve knowledge graph completeness with explainable and continually learning methods.</p>
+            <span class="tag">Open Science</span>
+            <h3>Berlin Open Science Platform (BUA)</h3>
+            <p>Developed meta4bua, a centralized metadata portal that federates institutional repositories across the Berlin University Alliance. <a href="https://www.tu.berlin/">TU Berlin</a></p>
           </article>
           <article class="card">
-            <span class="tag">Biodiversity AI</span>
-            <h3>Biodiversity Knowledge Integration</h3>
-            <p>Developing knowledge graph and LLM-based approaches for semantic integration, entity resolution, and biodiversity knowledge modeling within large-scale scientific data infrastructures.</p>
+            <span class="tag">Research Data</span>
+            <h3>NFDI4DataScience</h3>
+            <p>Developed Semantic Web metadata portals to improve discovery and interoperability across research data infrastructures. <a href="https://www.tu.berlin/">TU Berlin</a></p>
           </article>
           <article class="card">
-            <span class="tag">Explainable AI</span>
-            <h3>SHACL-Based Neuro-Symbolic Explainability</h3>
-            <p>Developing neuro-symbolic methods for continual relation extraction and hallucination resolution with SHACL-based explainability for trustworthy knowledge graph construction.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Large Language Models</span>
-            <h3>Large Language Models for Continual Relation Extraction</h3>
-            <p>Investigating LLM-based approaches for continual relation extraction to improve adaptive knowledge graph completion across evolving scientific domains.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Retrieval-Augmented Generation</span>
-            <h3>Retrieval-Augmented Relation Extraction</h3>
-            <p>Building retrieval-augmented generation workflows for relation extraction that combine external evidence with more reliable structured prediction.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Ontology Matching</span>
-            <h3>GraphMatcher</h3>
-            <p>Advancing ontology matching with graph representation learning methods for alignment discovery across heterogeneous knowledge organization systems.</p>
+            <span class="tag">Biodiversity</span>
+            <h3>BioFiD</h3>
+            <p>Contributed to the DFG BioFiD Phase IV research proposal and the NFDI4Biodiversity FlexFund 2026 proposal. <a href="https://www.senckenberg.de/en/">Senckenberg</a></p>
           </article>
         </div>
       </div>
@@ -445,25 +108,19 @@
 
     <section id="resume">
       <div class="container">
-        <div class="section-title">
-          <span>📄 Resume</span>
-          <h2>Resume / CV</h2>
-          <p>Selected education, experience, skills, and academic service from the current CV.</p>
-        </div>
         <div class="resume-grid">
           <div class="card resume-section">
             <h3>Education</h3>
             <ul>
-              <li><strong>PhD in Computer Science</strong>, Free University of Berlin, Germany (12/2021–Present)<br>Thesis: Continual Relation Extraction for Knowledge Graph Completeness</li>
+              <li><strong>PhD in Computer Science</strong>, Freie Universität Berlin, Germany (12/2021–10/2026)<br>Thesis: Continual Relation Extraction for Knowledge Graph Completeness</li>
               <li><strong>Master of Science in Data Science</strong>, University of Potsdam, Germany (10/2018–09/2021)<br>Thesis: A Deep Learning Approach for Domain-Specific Automated Ontology Construction</li>
               <li><strong>Bachelor of Computer Engineering</strong>, Ege University, Turkey (09/2010–07/2015)<br>Thesis: Testing Ontology-Based Semantic Relatedness Measurement in Graph Database in Flickr Dataset</li>
-              <li><strong>Demre Anatolian High School</strong>, Turkey (09/2005–06/2009)<br>Math and Science Track</li>
             </ul>
           </div>
           <div class="card resume-section">
             <h3>Experience</h3>
             <ul>
-              <li><strong>Research Scientist</strong>, Senckenberg – Leibniz Institution for Biodiversity and Earth System Research (02/2026–Present)</li>
+              <li><strong>Research Scientist</strong>, Senckenberg – Leibniz Institution for Biodiversity and Earth System Research (02/2026–11/2026)</li>
               <li><strong>Research Associate</strong>, Technische Universität Berlin (02/2023–03/2025)</li>
               <li><strong>Software Engineer</strong>, MetGlobal (10/2016–03/2017)</li>
               <li><strong>Software Engineer</strong>, Garanti BBVA Technology (02/2016–08/2016)</li>
@@ -484,7 +141,6 @@
             <h3>Awards / Service</h3>
             <ul>
               <li>Best Scientific Research Report Award, ISWS 2023</li>
-              <li>Graduate Education Scholarship for Study Abroad, Republic of Turkey Ministry of National Education</li>
               <li>ISWC 2026 Resource Track Reviewer</li>
               <li>Editorial Activities, Journal of Web Semantics</li>
             </ul>
@@ -496,35 +152,37 @@
     <section id="publications">
       <div class="container">
         <div class="section-title">
-          <span>📚 Publications</span>
           <h2>Selected Publications</h2>
-          <p>Selected recent publications and submissions from the CV.</p>
         </div>
+        <h3>Journal Articles</h3>
         <ul class="list">
           <li class="list-item">
             <div class="meta">2026</div>
+            <h3>SHACL-Based Symbolic Memory for Continual Relation Extraction and Hallucination Resolution</h3>
+            <p>Ş. Efeoğlu and A. Paschke. Journal of Web Semantics. <a href="https://doi.org/10.1016/j.websem.2026.100892">DOI: 10.1016/j.websem.2026.100892</a></p>
+          </li>
+          <li class="list-item">
+            <div class="meta">2026</div>
             <h3>Large Language Models for Continual Relation Extraction</h3>
-            <p>IEEE Access journal</p>
+            <p>Ş. Efeoğlu, A. Paschke, and S. Schimmler. IEEE Access. <a href="https://doi.org/10.1109/ACCESS.2026.3682652">DOI: 10.1109/ACCESS.2026.3682652</a></p>
           </li>
           <li class="list-item">
             <div class="meta">2025</div>
-            <h3>Retrieval-Augmented Generation-based Relation Extraction</h3>
-            <p>Semantic Web Journal</p>
+            <h3>Retrieval-Augmented Generation-Based Relation Extraction</h3>
+            <p>Ş. Efeoğlu and A. Paschke. Semantic Web, 16(5). <a href="https://doi.org/10.1177/22104968251385519">DOI: 10.1177/22104968251385519</a></p>
+          </li>
+        </ul>
+        <h3>Conference and Workshop Papers</h3>
+        <ul class="list">
+          <li class="list-item">
+            <div class="meta">EACL 2027</div>
+            <h3>Analysis of Inverse Relation Directionality in Large Language Models</h3>
+            <p>Ş. Efeoğlu and A. Paschke. Accepted to the Findings of EACL 2027. <a href="https://doi.org/10.48550/arXiv.2608.03512">DOI: 10.48550/arXiv.2608.03512</a></p>
           </li>
           <li class="list-item">
-            <div class="meta">2025</div>
+            <div class="meta">ACL 2025</div>
             <h3>Fine-Tuning Large Language Models for Relation Extraction within a Retrieval-Augmented Generation Framework</h3>
-            <p>ACL 2025 XLLM Workshop Paper.</p>
-          </li>
-          <li class="list-item">
-            <div class="meta">2024</div>
-            <h3>Exploring Prompt Generation Utilizing Graph Search Algorithms for Ontology Matching</h3>
-            <p>Semantics 2024</p>
-          </li>
-          <li class="list-item">
-            <div class="meta">2022</div>
-            <h3>GraphMatcher: A Graph Representation Learning Approach for Ontology Matching</h3>
-            <p>International Workshop on Ontology Matching, ISWC 2022.</p>
+            <p>Ş. Efeoğlu and A. Paschke. Proceedings of the 1st Joint Workshop on Large Language Models and Structure Modeling (XLLM 2025), pp. 1–7. <a href="https://doi.org/10.18653/v1/2025.xllm-1.1">DOI: 10.18653/v1/2025.xllm-1.1</a></p>
           </li>
         </ul>
       </div>
@@ -533,7 +191,6 @@
     <section id="news">
       <div class="container">
         <div class="section-title">
-          <span>✨ News</span>
           <h2>News</h2>
           <p>Recent milestones from research, infrastructure, and academic service.</p>
         </div>
@@ -546,7 +203,7 @@
           <li class="list-item">
             <div class="meta">2026</div>
             <h3>Joined Senckenberg as Research Scientist</h3>
-            <p>Working on knowledge graph and LLM-based approaches for semantic integration, entity resolution, and biodiversity knowledge modeling.</p>
+            <p>Worked on knowledge graph and LLM-based approaches for semantic integration, entity resolution, and biodiversity knowledge modeling.</p>
           </li>
           <li class="list-item">
             <div class="meta">2026</div>
@@ -572,9 +229,6 @@
         <div class="contact-box">
           <div>
             <h2>✉️ Contact</h2>
-            <p>
-              For research collaborations, publications, and project updates, please get in touch by email or follow my work online.
-            </p>
           </div>
           <div>
             <div class="button-row">
@@ -600,7 +254,8 @@
 
   <footer>
     <div class="container">
-      <p><strong>Sefika Efeoglu</strong> &copy; 2026.</p>
+      <p><strong>Şefika Efeoğlu</strong> &copy; 2026.</p>
+      <p><strong>Note:</strong> Intentionally no CSS content</p>
     </div>
   </footer>
 </body>
