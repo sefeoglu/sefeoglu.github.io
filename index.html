@@ -5,81 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Şefika Efeoğlu | Researcher</title>
   <meta name="description" content="Research scientist working on knowledge graphs, large language models, continual learning, and trustworthy AI." />
-  <style>
-    body {
-      max-width: 960px;
-      margin: 2rem auto;
-      padding: 0 clamp(16px, 4vw, 56px);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      line-height: 1.6;
-    }
-
-    h1 {
-      margin-top: 0;
-    }
-
-    .profile-header {
-      display: grid;
-      grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
-      gap: 14px;
-      align-items: start;
-    }
-
-    .profile-photo img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .profile-contacts {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .profile-summary {
-      margin: 1.5rem 0 2rem;
-    }
-
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.25rem;
-    }
-
-    .button-row a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-
-    .contact-box svg {
-      width: 1em;
-      height: 1em;
-      vertical-align: middle;
-    }
-
-    @media (max-width: 700px) {
-      .profile-header {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      .profile-photo img {
-        max-width: 220px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header id="home">
+  <nav class="site-nav" aria-label="Main">
+    <div class="container">
+      <a class="brand" href="#home">Şefika Efeoğlu</a>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Background</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="home" class="container">
     <div class="profile-header">
       <div class="profile-photo">
         <img src="assets/images/pic.jpg" alt="Şefika Efeoğlu" width="1350" height="1800" />
       </div>
       <div>
         <h1>Şefika Efeoğlu</h1>
+        <p class="profile-role">Researcher · Knowledge Graphs · Large Language Models · Continual Learning</p>
         <ul class="profile-contacts">
-          <li><a href="mailto:sefikaefeoglu@gmail.com">sefikaefeoglu@gmail.com</a></li>
           <li><a href="https://github.com/sefeoglu">github.com/sefeoglu</a></li>
           <li><a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&amp;hl=tr">Google Scholar</a></li>
           <li><a href="https://huggingface.co/Sefika">Hugging Face</a></li>
@@ -119,6 +69,9 @@
 
     <section id="resume">
       <div class="container">
+        <div class="section-title">
+          <h2>Background</h2>
+        </div>
         <div class="resume-grid">
           <div class="card resume-section">
             <h3>Education</h3>
@@ -165,7 +118,7 @@
         <div class="section-title">
           <h2>Selected Publications</h2>
         </div>
-        <h3>Journal Articles</h3>
+        <h3 class="group-title">Journal Articles</h3>
         <ul class="list">
           <li class="list-item">
             <div class="meta">2026</div>
@@ -183,7 +136,7 @@
             <p>Ş. Efeoğlu and A. Paschke. Semantic Web, 16(5). <a href="https://doi.org/10.1177/22104968251385519">DOI: 10.1177/22104968251385519</a></p>
           </li>
         </ul>
-        <h3>Conference and Workshop Papers</h3>
+        <h3 class="group-title">Conference and Workshop Papers</h3>
         <ul class="list">
           <li class="list-item">
             <div class="meta">EACL 2027</div>
@@ -271,7 +224,6 @@
   <footer>
     <div class="container">
       <p><strong>Şefika Efeoğlu</strong> &copy; 2026.</p>
-      <p><strong>Note:</strong> Intentionally no CSS content</p>
     </div>
   </footer>
 </body>
