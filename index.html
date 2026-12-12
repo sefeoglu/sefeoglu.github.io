@@ -7,8 +7,15 @@
   <meta name="description" content="Research scientist working on knowledge graphs, large language models, continual learning, and trustworthy AI." />
   <style>
     body {
-      margin-left: clamp(16px, 4vw, 56px);
-      margin-right: clamp(16px, 4vw, 56px);
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 clamp(16px, 4vw, 56px);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    h1 {
+      margin-top: 0;
     }
 
     .profile-header {
@@ -25,17 +32,25 @@
     }
 
     .profile-contacts {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.25rem 1rem;
-    }
-
-    .profile-contacts p {
+      list-style: none;
       margin: 0;
+      padding: 0;
     }
 
     .profile-summary {
       margin: 1.5rem 0 2rem;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .button-row a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
     }
 
     .contact-box svg {
@@ -52,10 +67,6 @@
       .profile-photo img {
         max-width: 220px;
       }
-
-      .profile-contacts {
-        grid-template-columns: minmax(0, 1fr);
-      }
     }
   </style>
 </head>
@@ -63,16 +74,16 @@
   <header id="home">
     <div class="profile-header">
       <div class="profile-photo">
-        <img src="pic.jpg" alt="Şefika Efeoğlu" />
+        <img src="pic.jpg" alt="Şefika Efeoğlu" width="1350" height="1800" />
       </div>
       <div>
         <h1>Şefika Efeoğlu</h1>
-        <div class="profile-contacts">
-          <p><a href="mailto:sefikaefeoglu@gmail.com">sefikaefeoglu@gmail.com</a><br />
-            <a href="https://github.com/sefeoglu">github.com/sefeoglu</a><br />
-            <a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&amp;hl=tr">Google Scholar</a><br />
-            <a href="https://huggingface.co/Sefika">Hugging Face</a></p>
-        </div>
+        <ul class="profile-contacts">
+          <li><a href="mailto:sefikaefeoglu@gmail.com">sefikaefeoglu@gmail.com</a></li>
+          <li><a href="https://github.com/sefeoglu">github.com/sefeoglu</a></li>
+          <li><a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&amp;hl=tr">Google Scholar</a></li>
+          <li><a href="https://huggingface.co/Sefika">Hugging Face</a></li>
+        </ul>
       </div>
     </div>
     <p class="profile-summary">My research focuses on continual learning, representation learning, and neuro-symbolic AI, with an emphasis on the reliability and robustness of foundation models. I investigate how large language models (LLMs) acquire, retain, and update relational knowledge while preserving semantic and structural consistency. My research interests include catastrophic forgetting, selective unlearning, learning from sparse and incomplete data streams, and the development of representation-aware learning methods. I am also interested in graph representation learning, structured knowledge representation, and uncertainty-aware evaluation of continually learning systems.</p>
@@ -158,17 +169,17 @@
         <ul class="list">
           <li class="list-item">
             <div class="meta">2026</div>
-            <h3>SHACL-Based Symbolic Memory for Continual Relation Extraction and Hallucination Resolution</h3>
+            <h4>SHACL-Based Symbolic Memory for Continual Relation Extraction and Hallucination Resolution</h4>
             <p>Ş. Efeoğlu and A. Paschke. Journal of Web Semantics. <a href="https://doi.org/10.1016/j.websem.2026.100892">DOI: 10.1016/j.websem.2026.100892</a></p>
           </li>
           <li class="list-item">
             <div class="meta">2026</div>
-            <h3>Large Language Models for Continual Relation Extraction</h3>
+            <h4>Large Language Models for Continual Relation Extraction</h4>
             <p>Ş. Efeoğlu, A. Paschke, and S. Schimmler. IEEE Access. <a href="https://doi.org/10.1109/ACCESS.2026.3682652">DOI: 10.1109/ACCESS.2026.3682652</a></p>
           </li>
           <li class="list-item">
             <div class="meta">2025</div>
-            <h3>Retrieval-Augmented Generation-Based Relation Extraction</h3>
+            <h4>Retrieval-Augmented Generation-Based Relation Extraction</h4>
             <p>Ş. Efeoğlu and A. Paschke. Semantic Web, 16(5). <a href="https://doi.org/10.1177/22104968251385519">DOI: 10.1177/22104968251385519</a></p>
           </li>
         </ul>
@@ -176,12 +187,12 @@
         <ul class="list">
           <li class="list-item">
             <div class="meta">EACL 2027</div>
-            <h3>Analysis of Inverse Relation Directionality in Large Language Models</h3>
+            <h4>Analysis of Inverse Relation Directionality in Large Language Models</h4>
             <p>Ş. Efeoğlu and A. Paschke. Accepted to the Findings of EACL 2027. <a href="https://doi.org/10.48550/arXiv.2608.03512">DOI: 10.48550/arXiv.2608.03512</a></p>
           </li>
           <li class="list-item">
             <div class="meta">ACL 2025</div>
-            <h3>Fine-Tuning Large Language Models for Relation Extraction within a Retrieval-Augmented Generation Framework</h3>
+            <h4>Fine-Tuning Large Language Models for Relation Extraction within a Retrieval-Augmented Generation Framework</h4>
             <p>Ş. Efeoğlu and A. Paschke. Proceedings of the 1st Joint Workshop on Large Language Models and Structure Modeling (XLLM 2025), pp. 1–7. <a href="https://doi.org/10.18653/v1/2025.xllm-1.1">DOI: 10.18653/v1/2025.xllm-1.1</a></p>
           </li>
         </ul>
@@ -237,7 +248,7 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.19-.02-2.15-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.69.08-.69 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.34.95.1-.75.4-1.25.72-1.54-2.56-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.47.11-3.07 0 0 .97-.31 3.19 1.18a10.96 10.96 0 0 1 5.8 0c2.22-1.49 3.18-1.18 3.18-1.18.63 1.6.24 2.78.12 3.07.74.8 1.18 1.82 1.18 3.08 0 4.43-2.69 5.4-5.26 5.68.42.36.78 1.08.78 2.18 0 1.57-.02 2.84-.02 3.23 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
                 <span>GitHub</span>
               </a>
-              <a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&hl=tr" class="btn secondary">
+              <a href="https://scholar.google.com/citations?user=Go4pPI0AAAAJ&amp;hl=tr" class="btn secondary">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1.5 8 12 14 20.5 9.14V16H22V8L12 2Zm-6 9.73V16c0 2.76 3.13 5 6 5s6-2.24 6-5v-4.27L12 15l-6-3.27Z"/></svg>
                 <span>Google Scholar</span>
               </a>
